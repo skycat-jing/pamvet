@@ -1,0 +1,5 @@
+# common-auth
+auth       required     pam_faillock.so preauth
+auth       sufficient   pam_unix.so
+auth       required     pam_faillock.so authfail
+auth       required     pam_deny.so

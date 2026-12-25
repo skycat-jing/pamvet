@@ -1,0 +1,3 @@
+# common-account
+account    required     pam_faillock.so
+account    required     pam_unix.so

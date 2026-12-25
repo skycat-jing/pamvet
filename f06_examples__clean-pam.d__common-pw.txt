@@ -1,0 +1,3 @@
+# common-pw
+password   requisite    pam_pwquality.so retry=3 minlen=12
+password   required     pam_unix.so yescrypt
