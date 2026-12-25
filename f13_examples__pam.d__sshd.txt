@@ -1,0 +1,6 @@
+# sshd
+auth       required     pam_wheel.so trust
+@include common-auth
+@include common-account
+@include common-pw
+@include common-session

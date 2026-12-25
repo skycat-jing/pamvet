@@ -1,0 +1,7 @@
+# su
+auth       required     pam_wheel.so use_uid
+auth       required     pam_unix.so
+account    required     pam_unix.so
+password   required     pam_pwquality.so minlen=6
+password   required     pam_unix.so
+session    required     pam_limits.so

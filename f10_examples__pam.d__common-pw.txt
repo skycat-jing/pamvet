@@ -1,0 +1,3 @@
+# common-password
+password   required     pam_cracklib.so minlen=4
+password   required     pam_unix.so sha256

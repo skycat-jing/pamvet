@@ -1,0 +1,4 @@
+# common-auth
+auth       sufficient   pam_rootok.so
+auth       optional     pam_unix.so nullok
+auth       required     pam_tally2.so deny=3

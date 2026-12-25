@@ -1,0 +1,3 @@
+# common-session
+session    required     pam_limits.so
+session    required     pam_unix.so

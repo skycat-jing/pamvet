@@ -1,0 +1,9 @@
+# PAM configuration for login with the usual problems
+auth       required     pam_env.so
+auth       optional     pam_unix.so nullok
+auth       sufficient   pam_permit.so
+account    required     pam_unix.so
+account    sufficient   pam_permit.so
+password   required     pam_unix.so md5
+session    optional     pam_rootok.so
+session    required     pam_exec.so /usr/local/bin/notify.sh
